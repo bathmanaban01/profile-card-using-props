@@ -1,0 +1,71 @@
+/* Container styles */
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: #1a1a1a;
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #fff;
+}
+
+/* Card container for flex layout */
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+/* Individual card styles */
+.card {
+  background: #2c2c2c;
+  color: #fff; 
+  padding: 20px;
+  width: 250px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.8);
+}
+
+/* Image styles */
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* Text styling */
+.card h2 {
+  font-size: 1.3rem;
+  margin: 10px 0 5px;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin: 5px 0;
+  font-weight: 400;
+  color: #ccc;
+}
+
+.card h4 {
+  font-size: 1rem;
+  margin: 5px 0;
+  color: #ffa500; /* Accent color */
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #ddd;
+  line-height: 1.4;
+}
+
+
